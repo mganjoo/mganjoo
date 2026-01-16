@@ -22,7 +22,7 @@
   - [Knights Tour Game](https://knights-tour-game.vercel.app/): a chess puzzle involving knight movements.
   Written in React using my gchessboard library ([code](https://github.com/mganjoo/knights-tour-game)).
 - My [wedding website](https://github.com/mganjoo/alisha-and-milind-wedding), which was a fun excuse to
-  learn react. Written using Gatsby, React and a simple Firebase backend for multi-event RSVP management.
+  learn React. Written using Gatsby, React and a simple Firebase backend for multi-event RSVP management.
 
 # Contact
 
