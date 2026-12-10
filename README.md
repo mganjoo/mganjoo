@@ -2,6 +2,7 @@
 
 # Side projects
 
+- [Twenty Questions](https://twentyquestions.org): Play 20 Questions, the classic deduction parlor game, against AI.
 - [Apple Health Exporter](https://github.com/mganjoo/apple-health-exporter): a Python module to export
   Apple Health data for analysis.
 - [gchessboard](https://github.com/mganjoo/gchessboard): an accessible, interactive, and customizable
